@@ -1,0 +1,183 @@
+/* RESET */
+
+*{
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+/* TOP HEADER */
+
+.top-header{
+  background-color: #003366;
+  color: white;
+  display: flex;
+  justify-content: space-between;
+  padding: 8px 40px;
+  font-size: 14px;
+}
+
+.top-header a{
+  color: white;
+  text-decoration: none;
+  margin-left: 15px;
+}
+
+.left-text span{
+  margin-right: 10px;
+}
+
+/* MAIN HEADER */
+
+.main-header{
+  background-color: white;
+  padding: 15px 40px;
+  border-bottom: 1px solid #ddd;
+}
+
+.logo-section{
+  display: flex;
+  align-items: center;
+}
+
+.logo{
+  width: 90px;
+  height: auto;
+  margin-right: 20px;
+}
+
+.title-section h1{
+  font-size: 30px;
+  color: #003366;
+  font-weight: bold;
+}
+
+.title-section p{
+  color: #555;
+  margin-top: 5px;
+  font-size: 14px;
+}
+
+/* NAVBAR */
+
+.navbar{
+  background-color: #00509e;
+  padding: 0 40px;
+}
+
+.nav-links{
+  list-style: none;
+  display: flex;
+  align-items: center;
+}
+
+.nav-links li{
+  position: relative;
+}
+
+.nav-links li a{
+  display: block;
+  padding: 15px 20px;
+  color: white;
+  text-decoration: none;
+  font-weight: 500;
+  transition: 0.3s;
+}
+
+.nav-links li a:hover{
+  background-color: #003f7d;
+}
+
+/* RESPONSIVE */
+
+@media(max-width: 768px){
+
+  .top-header{
+    flex-direction: column;
+    text-align: center;
+    gap: 10px;
+  }
+
+  .logo-section{
+    flex-direction: column;
+    text-align: center;
+  }
+
+  .logo{
+    margin-bottom: 10px;
+  }
+
+  .title-section h1{
+    font-size: 22px;
+  }
+
+  .nav-links{
+    flex-direction: column;
+  }
+
+  .nav-links li{
+    width: 100%;
+  }
+
+  .nav-links li a{
+    border-top: 1px solid rgba(255,255,255,0.2);
+  }
+
+  /* NAVBAR */
+
+.navbar{
+  background: #00509e;
+}
+
+.nav-links{
+  list-style: none;
+  display: flex;
+  margin: 0;
+  padding: 0;
+}
+
+.nav-links li{
+  position: relative;
+}
+
+.nav-links li a{
+  display: block;
+  padding: 15px 20px;
+  color: white;
+  text-decoration: none;
+}
+
+/* DROPDOWN */
+
+.dropdown-menu{
+  position: absolute;
+  top: 100%;
+  left: 0;
+
+  background: white;
+  min-width: 220px;
+
+  list-style: none;
+  padding: 0;
+  margin: 0;
+
+  display: none;   /* IMPORTANT */
+}
+
+/* SHOW ON HOVER */
+
+.dropdown:hover .dropdown-menu{
+  display: block;
+}
+
+/* DROPDOWN LINKS */
+
+.dropdown-menu li a{
+  color: black;
+  padding: 12px 15px;
+}
+
+.dropdown-menu li a:hover{
+  background: #f2f2f2;
+}
+}
